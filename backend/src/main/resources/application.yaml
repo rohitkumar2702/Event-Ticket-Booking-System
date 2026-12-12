@@ -1,0 +1,32 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: event-booking-system
+
+  datasource:
+    # Yahan URL ke aakhir mein timezone=UTC add kiya gaya hai
+    url: jdbc:postgresql://localhost:5433/event_booking?options=-c%20timezone=UTC
+    username: event_user
+    password: event_pass
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  jackson:
+    datatype:
+      datetime:
+        write-dates-as-timestamps: false
+
+logging:
+  level:
+    org.hibernate.SQL: debug
+    org.hibernate.type.descriptor.sql.BasicBinder: trace
