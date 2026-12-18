@@ -183,7 +183,7 @@ Navigate to the `backend` directory and run the following commands:
 
 ```bash
 cd backend
-mvnw.cmd spring-boot:run
+.\mvnw.cmd spring-boot:run
 ```
 The Spring Boot API will start at:
 
